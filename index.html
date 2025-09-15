@@ -1,0 +1,685 @@
+<html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسابقة اليوم الوطني 2025 - شركة الماجد للعود</title>
+    <meta name="description" content="مسابقة اليوم الوطني 2025 للمشرفين - شركة الماجد للعود">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 50%, #fefce8 100%);
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, #000000 0%, #80c89b 100%);
+            color: white;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            text-align: center;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+            padding: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-bottom: 1rem;
+        }
+
+        .main-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .contest-title {
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: #fef3c7;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        /* Countdown Timer */
+        .countdown-section {
+            background: linear-gradient(135deg, #000000 0%, #80c89b 100%);
+            padding: 2rem 1rem;
+        }
+
+        .countdown-title {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #15803d;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .time-unit {
+            background: white;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            min-width: 80px;
+            text-align: center;
+        }
+
+        .time-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #16a34a;
+        }
+
+        .time-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        /* Motivational Quote */
+        .quote-section {
+            background: linear-gradient(135deg, #dcfce7 0%, #fef3c7 100%);
+            padding: 1.5rem 1rem;
+        }
+
+        .quote-container {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-right: 4px solid #16a34a;
+            text-align: center;
+        }
+
+        .quote-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #15803d;
+            line-height: 1.6;
+            transition: all 1s ease-in-out;
+            transform: scale(1);
+        }
+
+        .quote-text:hover {
+            transform: scale(1.05);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 2rem 1rem;
+        }
+
+        .section {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #1f2937;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section-description {
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .date-info {
+            background: #dcfce7;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            color: #15803d;
+            margin-bottom: 1rem;
+        }
+
+        /* Mechanism Steps */
+        .mechanism-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f0f9ff;
+            border-radius: 8px;
+            border-right: 4px solid #19a44c;
+            margin-bottom: 1rem;
+        }
+
+        .step-number {
+            background: #16a34a;
+            color: white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .step-text {
+            color: #374151;
+            line-height: 1.6;
+        }
+
+        /* Prize Grid */
+        .prize-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .prize-card {
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 2px solid;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .prize-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .prize-card.gold {
+            border-color: #fbbf24;
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+        }
+
+        .prize-card.silver {
+            border-color: #9ca3af;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+        }
+
+        .prize-card.bronze {
+            border-color: #f97316;
+            background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+        }
+
+        .prize-card.green {
+            border-color: #16a34a;
+            background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+        }
+
+        .prize-medal {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .prize-rank {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .prize-points {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #16a34a;
+            margin-bottom: 0.5rem;
+        }
+
+        .prize-amount {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ea580c;
+        }
+
+        /* Example Section */
+        .example-section {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .example-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .example-content {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 1rem;
+        }
+
+        .example-text {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .example-result {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* Call to Action */
+        .cta-section {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .cta-container {
+            background: linear-gradient(135deg, #000000 0%, #80c89b 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-title {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+
+        .cta-text {
+            font-size: 1.1rem;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .footer {
+             background: linear-gradient(135deg, #000000 0%, #80c89b 100%);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .footer-main {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-sub {
+            font-size: 0.9rem;
+            color: #bbf7d0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 1.5rem;
+            }
+
+            .contest-title {
+                font-size: 1.2rem;
+            }
+
+            .countdown-timer {
+                gap: 0.5rem;
+            }
+
+            .time-unit {
+                min-width: 60px;
+                padding: 0.75rem;
+            }
+
+            .time-value {
+                font-size: 1.5rem;
+            }
+
+            .section {
+                padding: 1.5rem;
+            }
+
+            .cta-title {
+                font-size: 1.5rem;
+            }
+
+            .prize-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <img src="https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/OqeQlR/nXCR6C2cOFuSv1iTLqtEoGAdovWmzeLmjn14NvN5.png" alt="شركة الماجد للعود" class="logo">
+                <h1 class="main-title">شركة الماجد للعود</h1>
+                <div class="contest-title">
+                    🏆 مسابقة اليوم الوطني 2025 🏆
+                </div>
+                <div class="subtitle">
+                    ⭐ ✨ إبداع المشرفين ✨ ⭐
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Countdown Timer -->
+    <section class="countdown-section">
+        <div class="container">
+            <div class="countdown-title" style="color: aliceblue">
+                🕐 الوقت المتبقي للمسابقة
+            </div>
+            <div class="countdown-timer" id="countdown">
+                <div class="time-unit">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">يوم</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">ساعة</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">دقيقة</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">ثانية</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivational Quote -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-container">
+                <div class="quote-text" id="motivationalQuote" style="opacity: 1; transform: translateY(0px);">✨ كل هدف يتحقق، هو نقطة فخر جديدة في مسيرتك. ✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <!-- Contest Description -->
+        <section class="section fade-in">
+            <div class="section-title">
+                👥 عن المسابقة
+            </div>
+            <p class="section-description">
+                انطلاقًا من حرص شركة الماجد للعود على تعزيز التنافس وروح الإنجاز، يسعدنا أن نعلن عن تفاصيل مسابقة اليوم الوطني 2025 المخصصة للمشرفين.
+            </p>
+            <div class="date-info">
+                📅 من الإثنين 15/09/2025م حتى السبت 20/09/2025م
+            </div>
+        </section>
+
+        <!-- Contest Mechanism -->
+        <section class="section fade-in">
+            <div class="section-title">
+                🎯 📌 آلية المسابقة:
+            </div>
+            <div class="mechanism-step">
+                <div class="step-number">1</div>
+                <div class="step-text">لكل مشرف هدف يومي محدد يُرسل له مباشرة.</div>
+            </div>
+            <div class="mechanism-step">
+                <div class="step-number">2</div>
+                <div class="step-text">عند تحقيق الهدف اليومي يحصل المشرف على نقطة واحدة.</div>
+            </div>
+            <div class="mechanism-step">
+                <div class="step-number">3</div>
+                <div class="step-text">النقاط تتراكم عبر أيام المسابقة لتحدد قيمة المكافأة النهائية.</div>
+            </div>
+        </section>
+
+        <!-- Prize Table -->
+        <section class="section fade-in">
+            <div class="section-title">
+                🏆 📊 جدول الجوائز – المشرفين ():
+            </div>
+            <div class="prize-grid">
+                <div class="prize-card gold">
+                    <div class="prize-medal">🥇</div>
+                    <div class="prize-rank">الأول</div>
+                    <div class="prize-points">6 نقاط</div>
+                    <div class="prize-amount">650 ريال</div>
+                </div>
+                <div class="prize-card gold">
+                    <div class="prize-medal">🥈</div>
+                    <div class="prize-rank">الثاني</div>
+                    <div class="prize-points">5 نقاط</div>
+                    <div class="prize-amount">500 ريال</div>
+                </div>
+                <div class="prize-card silver">
+                    <div class="prize-medal">🥉</div>
+                    <div class="prize-rank">الثالث</div>
+                    <div class="prize-points">4 نقاط</div>
+                    <div class="prize-amount">325 ريال</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-medal">🏅</div>
+                    <div class="prize-rank">المبدع</div>
+                    <div class="prize-points" style="color: darkorange">3 نقاط</div>
+                    <div class="prize-amount">200 ريال</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-medal">🏅</div>
+                    <div class="prize-rank">المتميز</div>
+                    <div class="prize-points" style="color: black">2 نقاط</div>
+                    <div class="prize-amount">125 ريال</div>
+                </div>
+                <div class="prize-card bronze">
+                    <div class="prize-medal">⭐</div>
+                    <div class="prize-rank">المشارك</div>
+                    <div class="prize-points" style="color: red">1 نقطة</div>
+                    <div class="prize-amount">50 ريال</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example -->
+        
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="cta-container pulse">
+                <div class="cta-title">
+                    🚀 استعد للتميز والإبداع!
+                </div>
+                <div class="cta-text">
+                    ابدأ رحلتك نحو الصدارة وحقق أهدافك اليومية لتفوز بالجوائز القيمة
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">🌟 بالتوفيق لجميع المشرفين المتميزين 🌟</div>
+            <div class="footer-sub">شركة الماجد للعود - مسابقة اليوم الوطني 2025</div>
+        </div>
+    </footer>
+
+    <script>
+        // Motivational quotes array
+        const motivationalQuotes = [
+            "كل نقطة تقربك من القمة… فاجعل التميز عادتك!",
+            "ابداعك اليوم هو نجاح الشركة غدًا.",
+            "المنافسة عادلة، والفرصة متاحة… كن أنت الأول!",
+            "كل هدف يتحقق، هو نقطة فخر جديدة في مسيرتك.",
+            "قيادة ناجحة = نتائج باهرة.",
+            "اجعل التحدي دافعك، والإنجاز بصمتك.",
+            "لا تنتظر الحظ… بل اصنعه بتحقيق أهدافك.",
+            "كل نقطة تساوي إنجازًا، وكل إنجاز يساوي نجاحًا.",
+            "طموحك طريقك، وأهدافك خطواتك.",
+            "اليوم تبدأ، وغدًا تحتفل.",
+            "من يزرع التميز، يحصد الصدارة.",
+            "مع كل إنجاز صغير، تقترب من الجائزة الكبرى."
+        ];
+
+        let currentQuoteIndex = 0;
+
+        // Function to update motivational quote
+        function updateQuote() {
+            const quoteElement = document.getElementById('motivationalQuote');
+            quoteElement.style.opacity = '0';
+            quoteElement.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                currentQuoteIndex = (currentQuoteIndex + 1) % motivationalQuotes.length;
+                quoteElement.textContent = `✨ ${motivationalQuotes[currentQuoteIndex]} ✨`;
+                quoteElement.style.opacity = '1';
+                quoteElement.style.transform = 'translateY(0)';
+            }, 500);
+        }
+
+        // Function to update countdown timer
+        function updateCountdown() {
+            const targetDate = new Date('2025-09-20T23:59:59').getTime();
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').textContent = days.toString().padStart(2, '0');
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            } else {
+                document.getElementById('days').textContent = '00';
+                document.getElementById('hours').textContent = '00';
+                document.getElementById('minutes').textContent = '00';
+                document.getElementById('seconds').textContent = '00';
+            }
+        }
+
+        // Function to add fade-in animation to elements
+        function addFadeInAnimation() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.section').forEach(section => {
+                observer.observe(section);
+            });
+        }
+
+        // Initialize everything when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Start countdown timer
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // Start quote rotation
+            setInterval(updateQuote, 4000);
+
+            // Add fade-in animations
+            addFadeInAnimation();
+
+            // Add hover effects to prize cards
+            document.querySelectorAll('.prize-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-8px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+        });
+    </script>
+
+</body></html>
